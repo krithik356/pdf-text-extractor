@@ -1,0 +1,16 @@
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Mac files
+.DS_Store
+
+# Ignore uploaded PDFs
+input_pdfs/*.pdf
+
+# Ignore extracted outputs
+output/*.txt
